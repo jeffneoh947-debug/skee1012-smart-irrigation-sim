@@ -1,0 +1,10 @@
+Metric,Fixed-Time,Sensor-Controlled,Comparison
+Total Water Pumped (L),1120.0,400.0,64.3% saved
+Drainage / Runoff Loss (L),507.6,7.7,499.8 L less
+Pump Run-Time (hours),9.33,3.33,6.00 h less
+Pump Start Cycles,28.0,5.0,23 fewer
+Pump Energy (Wh),336.0,120.0,64.3% saved
+Controller Energy (Wh),67.2,168.0,Timer vs. ESP32
+Total System Energy (Wh),403.2,288.0,28.6% saved
+"Low-Moisture Stress (<25%, min)",0.0,0.0,Target = 0 min
+Safety Cutoffs Triggered,0.0,0.0,Max 60 min/cycle
